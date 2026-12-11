@@ -29,6 +29,8 @@ jobs:
       - name: Check dates.json, sign it and build the page
         env:
           DATES_SIGNING_KEY: ${{ secrets.DATES_SIGNING_KEY }}
+        # shell: bash adds pipefail, so a mistake in dates.json fails the run despite the tee
+        shell: bash
         run: node scripts/publish.mjs --sign | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v5
         with:
