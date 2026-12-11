@@ -89,6 +89,8 @@ export function resolveCommittee(entry, where) {
     ramadanStatus: rAnnounced ? 'announced' : 'expected',
     eid,
     eidStatus: eAnnounced ? 'announced' : 'expected',
+    // The evening the committee looks for the moon, for the app's "moon sighting tonight".
+    ramadanEve: eve,
   };
 }
 

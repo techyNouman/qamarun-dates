@@ -26,7 +26,9 @@ test('the real dates.json is valid', () => {
     ramadanStatus: 'expected',
     eid: '2027-03-10',
     eidStatus: 'expected',
+    ramadanEve: '2027-02-07',
   });
+  assert.equal(years['1448']['turkey-diyanet'].ramadanEve, undefined);
   for (const year of Object.values(years)) {
     for (const d of Object.values(year)) {
       const length = (Date.parse(d.eid) - Date.parse(d.ramadan)) / 86_400_000;
@@ -56,6 +58,7 @@ test('reports what is announced and what is expected', () => {
     ramadanStatus: 'announced',
     eid: '2027-03-09',
     eidStatus: 'expected',
+    ramadanEve: '2027-02-07',
   });
 });
 
