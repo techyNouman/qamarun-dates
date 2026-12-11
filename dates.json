@@ -1,0 +1,215 @@
+{
+  "howToUpdate": "See README.md. On the night a committee announces, change its \"announced\" from null to \"seen\" or \"not seen\" and commit. Nothing else needs to change.",
+  "1448": {
+    "saudi": {
+      "name": "Saudi Arabia (Supreme Court)",
+      "ramadan": {
+        "lookForMoonOnEvening": "2027-02-07",
+        "expected": "seen",
+        "why": "Moon 23 hours old, 9° high, sets 45 min after the sun in Makkah",
+        "announced": null
+      },
+      "eid": {
+        "expected": "not seen",
+        "why": "On 29 Ramadan (8 Mar) the moon is 6 hours old and sets with the sun",
+        "announced": null
+      }
+    },
+    "pakistan-central": {
+      "name": "Pakistan: Central Ruet-e-Hilal Committee",
+      "ramadan": {
+        "lookForMoonOnEvening": "2027-02-07",
+        "expected": "not seen",
+        "why": "Moon 21 hours old at sunset in Karachi: rarely sighted",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (9 Mar) the moon is 28 hours old and 12° high",
+        "announced": null
+      }
+    },
+    "pakistan-peshawar": {
+      "name": "Peshawar (Masjid Qasim Ali Khan) committee",
+      "ramadan": {
+        "lookForMoonOnEvening": "2027-02-07",
+        "expected": "seen",
+        "why": "Usually follows witness reports a day before the central committee",
+        "announced": null
+      },
+      "eid": {
+        "expected": "not seen",
+        "why": "On 29 Ramadan (8 Mar) the moon is 4 hours old and sets with the sun",
+        "announced": null
+      }
+    },
+    "india-markazi": {
+      "name": "India: Markazi Chand Committee and city Ruet-e-Hilal committees",
+      "ramadan": {
+        "lookForMoonOnEvening": "2027-02-07",
+        "expected": "not seen",
+        "why": "Moon 21 hours old at sunset in Delhi: rarely sighted",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (9 Mar) the moon is 27 hours old and 12° high",
+        "announced": null
+      }
+    },
+    "india-kerala": {
+      "name": "Kerala: Qazis of Kerala",
+      "ramadan": {
+        "lookForMoonOnEvening": "2027-02-07",
+        "expected": "not seen",
+        "why": "Moon 21 hours old at sunset in Kozhikode, sets 37 min after the sun",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (9 Mar) the moon is 28 hours old and 11° high",
+        "announced": null
+      }
+    },
+    "bangladesh": {
+      "name": "Bangladesh: National Moon Sighting Committee",
+      "ramadan": {
+        "lookForMoonOnEvening": "2027-02-07",
+        "expected": "not seen",
+        "why": "Moon 20 hours old at sunset in Dhaka: rarely sighted",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (9 Mar) the moon is 27 hours old and 11° high",
+        "announced": null
+      }
+    },
+    "turkey-diyanet": {
+      "name": "Turkey: Diyanet (calculated calendar)",
+      "fixed": { "ramadan": "2027-02-08", "eid": "2027-03-09" },
+      "why": "Diyanet's published 2027 calendar"
+    },
+    "singapore-muis": {
+      "name": "Singapore: MUIS (calculated, MABIMS criteria)",
+      "fixed": { "ramadan": "2027-02-08", "eid": "2027-03-10" },
+      "why": "7 Feb: moon 7° high, 9° from the sun (criteria met). 8 Mar: moon below the horizon at sunset. Matches Singapore's 10 Mar public holiday"
+    },
+    "fcna": {
+      "name": "Fiqh Council of North America (calculated)",
+      "fixed": { "ramadan": "2027-02-08", "eid": "2027-03-09" },
+      "why": "FCNA rule: new moon before 12:00 GMT starts the month at that sunset. New moons 6 Feb 15:56 GMT and 8 Mar 09:30 GMT"
+    },
+    "calculation": {
+      "name": "Astronomical calculation (Umm al-Qura calendar)",
+      "fixed": { "ramadan": "2027-02-08", "eid": "2027-03-09" },
+      "why": "The Umm al-Qura calendar"
+    }
+  },
+  "1449": {
+    "saudi": {
+      "name": "Saudi Arabia (Supreme Court)",
+      "ramadan": {
+        "lookForMoonOnEvening": "2028-01-27",
+        "expected": "seen",
+        "why": "Moon 24 hours old, 9° high, sets 46 min after the sun in Makkah",
+        "announced": null
+      },
+      "eid": {
+        "expected": "not seen",
+        "why": "On 29 Ramadan (25 Feb) the moon is 5 hours old and sets with the sun",
+        "announced": null
+      }
+    },
+    "pakistan-central": {
+      "name": "Pakistan: Central Ruet-e-Hilal Committee",
+      "ramadan": {
+        "lookForMoonOnEvening": "2028-01-27",
+        "expected": "not seen",
+        "why": "Moon 22 hours old at sunset in Karachi: rarely sighted",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (26 Feb) the moon is 27 hours old and 11° high",
+        "announced": null
+      }
+    },
+    "pakistan-peshawar": {
+      "name": "Peshawar (Masjid Qasim Ali Khan) committee",
+      "ramadan": {
+        "lookForMoonOnEvening": "2028-01-27",
+        "expected": "seen",
+        "why": "Usually follows witness reports a day before the central committee",
+        "announced": null
+      },
+      "eid": {
+        "expected": "not seen",
+        "why": "On 29 Ramadan (25 Feb) the moon is 3 hours old and sets with the sun",
+        "announced": null
+      }
+    },
+    "india-markazi": {
+      "name": "India: Markazi Chand Committee and city Ruet-e-Hilal committees",
+      "ramadan": {
+        "lookForMoonOnEvening": "2028-01-27",
+        "expected": "not seen",
+        "why": "Moon 21 hours old at sunset in Delhi: rarely sighted",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (26 Feb) the moon is 26 hours old and 11° high",
+        "announced": null
+      }
+    },
+    "india-kerala": {
+      "name": "Kerala: Qazis of Kerala",
+      "ramadan": {
+        "lookForMoonOnEvening": "2028-01-27",
+        "expected": "not seen",
+        "why": "Moon 22 hours old at sunset in Kozhikode, sets 39 min after the sun",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (26 Feb) the moon is 27 hours old and 9° high",
+        "announced": null
+      }
+    },
+    "bangladesh": {
+      "name": "Bangladesh: National Moon Sighting Committee",
+      "ramadan": {
+        "lookForMoonOnEvening": "2028-01-27",
+        "expected": "not seen",
+        "why": "Moon 21 hours old at sunset in Dhaka: rarely sighted",
+        "announced": null
+      },
+      "eid": {
+        "expected": "seen",
+        "why": "On 29 Ramadan (26 Feb) the moon is 25 hours old and 10° high",
+        "announced": null
+      }
+    },
+    "turkey-diyanet": {
+      "name": "Turkey: Diyanet (calculated calendar)",
+      "fixed": { "ramadan": "2028-01-28", "eid": "2028-02-26" },
+      "why": "Calculated the same way as 2027; check Diyanet's 2028 calendar when it is published (usually in August)"
+    },
+    "singapore-muis": {
+      "name": "Singapore: MUIS (calculated, MABIMS criteria)",
+      "fixed": { "ramadan": "2028-01-28", "eid": "2028-02-27" },
+      "why": "27 Jan: moon 7° high, 9° from the sun (criteria met). 25 Feb: moon below the horizon at sunset"
+    },
+    "fcna": {
+      "name": "Fiqh Council of North America (calculated)",
+      "fixed": { "ramadan": "2028-01-28", "eid": "2028-02-26" },
+      "why": "FCNA rule: new moon before 12:00 GMT starts the month at that sunset. New moons 26 Jan 15:13 GMT and 25 Feb 10:38 GMT"
+    },
+    "calculation": {
+      "name": "Astronomical calculation (Umm al-Qura calendar)",
+      "fixed": { "ramadan": "2028-01-28", "eid": "2028-02-26" },
+      "why": "The Umm al-Qura calendar"
+    }
+  }
+}
